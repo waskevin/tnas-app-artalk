@@ -1,0 +1,13 @@
+{
+  "name": "Artalk",
+  "source": "https://artalk.js.org/",
+  "docker_image": "willowgod/artalk:sha-16fe646",
+  "version": "sha-16fe646",
+  "repository": "https://github.com/waskevin/tnas-app-artalk",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "Artalk container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
