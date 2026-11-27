@@ -1,8 +1,8 @@
 {
   "name": "Artalk",
   "source": "https://artalk.js.org/",
-  "docker_image": "willowgod/artalk:sha-16fe646",
-  "version": "sha-16fe646",
+  "docker_image": "artalk/artalk-go:nightly",
+  "version": "nightly",
   "repository": "https://github.com/waskevin/tnas-app-artalk",
   "architectures": [
     "linux/amd64",

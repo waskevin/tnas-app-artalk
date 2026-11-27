@@ -7,7 +7,7 @@ TOS 应用仓库说明：Artalk 的容器化部署与应用中心打包准备。
 Artalk 是一个可在自有 NAS 上运行的容器应用。
 
 - 上游项目：https://artalk.js.org/
-- Docker 镜像：willowgod/artalk:sha-16fe646
+- Docker 镜像：artalk/artalk-go:nightly
 - 项目仓库：https://github.com/waskevin/tnas-app-artalk
 
 ## 双架构支持
@@ -22,7 +22,7 @@ Artalk 是一个可在自有 NAS 上运行的容器应用。
 ## Docker 运行示例
 
 ```bash
-docker run -d --name artalk --restart unless-stopped -e TZ=Asia/Shanghai willowgod/artalk:sha-16fe646
+docker run -d --name artalk --restart unless-stopped -e TZ=Asia/Shanghai artalk/artalk-go:nightly
 ```
 
 如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
