@@ -4,7 +4,7 @@ TOS 应用仓库说明：Artalk 的容器化部署与应用中心打包准备。
 
 ## 应用简介
 
-Artalk 是一个可在自有 NAS 上运行的容器应用。
+Artalk 是一个自托管评论系统，可为网站提供评论、管理后台和 SQLite 存储。
 
 - 上游项目：https://artalk.js.org/
 - Docker 镜像：artalk/artalk-go:nightly
@@ -25,7 +25,7 @@ Artalk 是一个可在自有 NAS 上运行的容器应用。
 docker run -d --name artalk --restart unless-stopped -e TZ=Asia/Shanghai artalk/artalk-go:nightly
 ```
 
-如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
+官方 Docker 部署使用容器端口 23366、数据目录 `/data` 和 SQLite 文件 `artalk.db`；本 TOS 包映射宿主端口 10036，并持久化 `/data`。
 
 ## 配置与数据
 

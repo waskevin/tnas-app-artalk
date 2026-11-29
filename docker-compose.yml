@@ -4,3 +4,11 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      ATK_LOCALE: en
+      ATK_SITE_DEFAULT: TerraMaster Blog
+      ATK_SITE_URL: ${ATK_SITE_URL:-http://localhost:10036}
+      ATK_DB_FILE: /data/artalk.db
+    ports:
+      - "10036:23366"
+    volumes:
+      - ./data:/data
